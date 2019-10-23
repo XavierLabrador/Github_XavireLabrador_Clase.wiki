@@ -1,0 +1,3 @@
+## C_Tangana
+
+**Antón﻿ Álvarez Alfaro** (Madrid, 16 de juliol de 1990), més conegut com a C. Tangana, és un raper espanyol.  Va començar la seva carrera musical en 2006 sota el pseudònim de Crema, sent integrant del grup Agorazein juntament amb Algeron Díaz., Sticky M.A., Jerv.Agz., Fabianni i I-Ace. El madrileny es va coronar en 2017 dins del panorama mundial amb el seu hit «Mala Dona» Produït per Alizzz i Algeron Díaz (doble Disc de Platí),​ al qual li seguirien èxits com «Plorant en la Llim» Produït per Alizzz i Algeron Díaz (Disc de Platí)​ i «Ben Dur»(Disc d'Or).​ És coautor de la cançó «Malament» interpretada per la seva exparella Rosalía, treball que va rebre l'any 2018 dos premis Grammy Llatins.8​9​10​**
