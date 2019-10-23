@@ -5,4 +5,3 @@
 
 -  [Biografia](Biografía)
 
-	<a href="https://cdn.htmlgames.com/AirportManagement3/" target="_blank"><img src="https://cdn.htmlgames.com/AirportManagement3/img/icon/image-300x200.jpg"></a>
