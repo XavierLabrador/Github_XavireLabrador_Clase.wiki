@@ -1,0 +1,2 @@
+-  La música trap és un subgènere musical del hip-hop, originat als anys del canvi de segle XX al sud dels Estats Units.
+El trap existeix des dels anys noranta, però mai ha estat gaire popular, exceptuant ara l'època dels 2010-2019. La seva popularitat ha augmentat molt notòriament, sobretot als Estats Units, encara que als Països Catalans ha començat a fer-se molt més popular de poc ençà. Es pot dir que està en una època de creixement i d'expansió.
