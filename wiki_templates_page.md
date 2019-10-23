@@ -1,0 +1,5 @@
+-  El seu pare, al qual gairebé no va conèixer, era alemany. Es va criar en una família obrera i admira la seva mare, que el va cuidar sola traslladant-se junts a diversos indrets com Toronto fins a afincar-se a Alacant.
+
+El 2014 es va donar a conèixer a través d'uns vídeos a Youtube, però va ser el 2015 quan va publicar el seu vídeo Relax, on va multiplicar les visites i va decidir dedicar-se a la música. El seu vídeo Okay de 2016 és considerat una de les seves millors obres.[3] A principis de 2017 va publicar el disc Welcome to Gotham. El seu Lollypop de 2017 va ser molt criticat pel seu caràcter netament masclista i misògen.
+
+A part dels companys del grup DBT, escolta Dellafuente, C. Tangana i Recycled J, els francesos Booba (a qui aprecia especialment), Dosseh, 13Block, 40000Gang, Joke, Pso Thug; els americans Lil Uzi Vert, Tory Lanez, Future, Trill Sammy i Rae Sremmurd (compost per Swae Lee i Slim Jimmy), i els canadencs Section Boyz, Chip i Yungen de London.
