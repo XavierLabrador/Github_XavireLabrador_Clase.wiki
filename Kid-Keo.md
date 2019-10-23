@@ -6,3 +6,4 @@
 -  [Biografia](wiki_templates_page)
 
 
+<a href="https://cdn.htmlgames.com/Mahjong3D/" target="_blank"><img src="https://cdn.htmlgames.com/Mahjong3D/img/icon/image-300x200.jpg"></a>
