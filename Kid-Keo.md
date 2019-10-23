@@ -5,5 +5,4 @@
 
 -  [Biografia](wiki_templates_page)
 
-
-<iframe width="560" height="315" allow="fullscreen; autoplay; encrypted-media" src="https://games.construct.net/174/latest" frameborder="0" allowfullscreen="true" msallowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true" allowpaymentrequest="false" referrerpolicy="unsafe-url" sandbox="allow-same-origin allow-forms allow-scripts allow-pointer-lock allow-orientation-lock allow-popups" scrolling="no"></iframe>
+	<a href="https://cdn.htmlgames.com/AirportManagement3/" target="_blank"><img src="https://cdn.htmlgames.com/AirportManagement3/img/icon/image-300x200.jpg"></a>
